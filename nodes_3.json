@@ -1,0 +1,165 @@
+{
+  "flowTitle": "Ajustes",
+  "root": {
+    "type": "screen",
+    "title": "Ajustes",
+    "step": 2,
+    "image": [
+      "telas/ajustes1.png",
+      "telas/ajustes2.png"
+    ],
+    "children": [
+      {
+        "type": "action",
+        "title": "Editar nome da empresa",
+        "icon": "icon-arrow-right",
+        "children": [
+          {
+            "type": "screen",
+            "title": "Editar nome",
+            "step": 2,
+            "image": "telas/ajustes-nome.png",
+            "children": []
+          }
+        ]
+      },
+      {
+        "type": "action",
+        "title": "Editar CNPJ",
+        "icon": "icon-arrow-right",
+        "children": [
+          {
+            "type": "screen",
+            "title": "Editar CNPJ",
+            "step": 2,
+            "image": "telas/ajustes-cnpj.png",
+            "children": []
+          }
+        ]
+      },
+      {
+        "type": "action",
+        "title": "Ajustar limite",
+        "icon": "icon-arrow-right",
+        "children": [
+          {
+            "type": "screen",
+            "title": "Limite do MEI",
+            "step": 2,
+            "image": "telas/ajustes-limite.png",
+            "children": []
+          }
+        ]
+      },
+      {
+        "type": "action",
+        "title": "Exportar vendas",
+        "icon": "icon-arrow-right",
+        "children": [
+          {
+            "type": "screen",
+            "title": "Exportar vendas",
+            "step": 1,
+            "image": "telas/ajustes-exportar.png",
+            "children": []
+          }
+        ]
+      },
+      {
+        "type": "action",
+        "title": "Importar vendas",
+        "icon": "icon-arrow-right",
+        "children": [
+          {
+            "type": "screen",
+            "title": "Importar vendas",
+            "step": 1,
+            "image": "telas/ajustes-importar.png",
+            "children": [
+              {
+                "type": "action",
+                "title": "Selecionar arquivo",
+                "icon": "icon-arrow-right",
+                "children": [
+                  {
+                    "type": "screen",
+                    "title": "Selecionar",
+                    "step": 1,
+                    "image": "telas/ajustes-importar-selecionar.png",
+                    "children": [
+                      {
+                        "type": "screen",
+                        "title": "Confirmar",
+                        "step": 1,
+                        "image": "telas/ajustes-importar-confirmar.png",
+                        "children": [
+                          {
+                            "type": "screen",
+                            "title": "Vendas importadas",
+                            "step": 1,
+                            "image": "telas/ajustes-importar-sucesso.png",
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "action",
+                "title": "Baixar modelo",
+                "icon": "icon-arrow-right",
+                "children": [
+                  {
+                    "type": "screen",
+                    "title": "Baixar modelo",
+                    "step": 1,
+                    "image": "telas/ajustes-importar-modelo.png",
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "action",
+        "title": "Excluir dados",
+        "icon": "icon-arrow-right",
+        "children": [
+          {
+            "type": "screen",
+            "title": "Excluir dados",
+            "step": 1,
+            "image": "telas/ajustes-excluir.png",
+            "children": [
+              {
+                "type": "screen",
+                "title": "Dados excluídos",
+                "step": 1,
+                "image": "telas/ajustes-excluir-sucesso.png",
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "action",
+        "title": "Solicitar suporte",
+        "icon": "icon-arrow-right",
+        "children": [
+          {
+            "type": "screen",
+            "title": "Whatsapp",
+            "step": 3,
+            "image": "telas/ajustes-whatsapp.png",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

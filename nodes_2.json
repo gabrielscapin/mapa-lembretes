@@ -1,0 +1,95 @@
+{
+  "flowTitle": "Resumo anual",
+  "root": {
+    "type": "screen",
+    "title": "Resumo ano atual",
+    "step": 2,
+    "image": "telas/resumo.png",
+    "children": [
+      {
+        "type": "action",
+        "title": "Selecionar ano",
+        "icon": "icon-arrow-right",
+        "children": [
+          {
+            "type": "screen",
+            "title": "Seletor",
+            "step": 2,
+            "image": "telas/resumo-selecionarano.png",
+            "children": []
+          }
+        ]
+      },
+      {
+        "type": "action",
+        "title": "Navegar anos",
+        "icon": "icon-arrow-right",
+        "children": [
+          {
+            "type": "screen",
+            "title": "Ano futuro",
+            "step": 2,
+            "image": "telas/resumo-anofuturo.png",
+            "children": []
+          },
+          {
+            "type": "screen",
+            "title": "Ano passado",
+            "step": 2,
+            "image": "telas/resumo-anopassado.png",
+            "children": [
+              {
+                "type": "screen",
+                "title": "Limite do MEI extrapolado",
+                "step": 2,
+                "image": [
+                  "telas/resumo-limiteb1.png",
+                  "telas/resumo-limiteb2.png"
+                ],
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "action",
+        "title": "Filtrar",
+        "icon": "icon-arrow-right",
+        "children": [
+          {
+            "type": "screen",
+            "title": "Com nota",
+            "step": 2,
+            "image": "telas/resumo-filtrocomnota.png",
+            "children": []
+          },
+          {
+            "type": "screen",
+            "title": "Sem nota",
+            "step": 2,
+            "image": "telas/resumo-filtrosemnota.png",
+            "children": []
+          }
+        ]
+      },
+      {
+        "type": "action",
+        "title": "Limite do MEI",
+        "icon": "icon-arrow-right",
+        "children": [
+          {
+            "type": "screen",
+            "title": "Limite do MEI normal",
+            "step": 2,
+            "image": [
+              "telas/resumo-limitea1.png",
+              "telas/resumo-limitea2.png"
+            ],
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

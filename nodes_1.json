@@ -1,0 +1,216 @@
+{
+  "flowTitle": "Vendas",
+  "root": {
+    "type": "screen",
+    "title": "Loading",
+    "step": 1,
+    "image": "telas/tela-0.png",
+    "children": [
+      {
+        "type": "screen",
+        "title": "Lista de vendas",
+        "step": 2,
+        "image": [
+          "telas/vendas-lista1.png",
+          "telas/vendas-lista2.png"
+        ],
+        "children": [
+          {
+            "type": "action",
+            "title": "Buscar",
+            "icon": "icon-arrow-right",
+            "children": [
+              {
+                "type": "screen",
+                "title": "Buscar",
+                "step": 3,
+                "image": "telas/vendas-buscar.png",
+                "children": [
+                  {
+                    "type": "screen",
+                    "title": "Sem resultado",
+                    "step": 2,
+                    "image": "telas/vendas-buscar-negativo.png",
+                    "children": []
+                  },
+                  {
+                    "type": "screen",
+                    "title": "Resultados no mês",
+                    "step": 1,
+                    "image": "telas/vendas-buscar-positivo-mes.png",
+                    "children": [
+                      {
+                        "type": "screen",
+                        "title": "Todos os resultados",
+                        "step": 2,
+                        "image": [
+                          "telas/vendas-buscar-positivo-todos1.png",
+                          "telas/vendas-buscar-positivo-todos2.png"
+                        ],
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "type": "screen",
+                    "title": "Selecionar período",
+                    "step": 3,
+                    "image": "telas/vendas-buscar-seletor.png",
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "action",
+            "title": "Adicionar",
+            "icon": "icon-arrow-right",
+            "children": [
+              {
+                "type": "screen",
+                "title": "Adicionar venda",
+                "step": 2,
+                "image": "telas/vendas-adicionar.png",
+                "children": [
+                  {
+                    "type": "screen",
+                    "title": "Venda adicionada",
+                    "step": 1,
+                    "image": "telas/vendas-adicionar-sucesso.png",
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "action",
+            "title": "Selecionar período",
+            "icon": "icon-arrow-right",
+            "children": [
+              {
+                "type": "screen",
+                "title": "Seletor",
+                "step": 2,
+                "image": "telas/vendas-selecionarperiodo.png",
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "action",
+            "title": "Navegar meses",
+            "icon": "icon-arrow-right",
+            "children": [
+              {
+                "type": "screen",
+                "title": "Mês futuro",
+                "step": 3,
+                "image": "telas/vendas-mesfuturo.png",
+                "children": []
+              },
+              {
+                "type": "screen",
+                "title": "Mês passado",
+                "step": 2,
+                "image": "telas/vendas-mespassado.png",
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "action",
+            "title": "Visualizar venda",
+            "icon": "icon-arrow-right",
+            "children": [
+              {
+                "type": "screen",
+                "title": "Detalhes da venda",
+                "step": 1,
+                "image": [
+                  "telas/vendas-detalhes1.png",
+                  "telas/vendas-detalhes2.png"
+                ],
+                "children": [
+                  {
+                    "type": "action",
+                    "title": "Editar",
+                    "icon": "icon-arrow-right",
+                    "children": [
+                      {
+                        "type": "screen",
+                        "title": "Editar venda",
+                        "step": 2,
+                        "image": [
+                          "telas/vendas-editar1.png",
+                          "telas/vendas-editar2.png"
+                        ],
+                        "children": [
+                          {
+                            "type": "screen",
+                            "title": "Edição confirmada",
+                            "step": 3,
+                            "image": "telas/vendas-editar-sucesso.png",
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "action",
+                    "title": "Duplicar",
+                    "icon": "icon-arrow-right",
+                    "children": [
+                      {
+                        "type": "screen",
+                        "title": "Duplicar venda",
+                        "step": 2,
+                        "image": [
+                          "telas/vendas-duplicar1.png",
+                          "telas/vendas-duplicar2.png"
+                        ],
+                        "children": [
+                          {
+                            "type": "screen",
+                            "title": "Venda duplicada",
+                            "step": 1,
+                            "image": "telas/vendas-duplicar-sucesso.png",
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "action",
+                    "title": "Excluir",
+                    "icon": "icon-arrow-right",
+                    "children": [
+                      {
+                        "type": "screen",
+                        "title": "Confirmar",
+                        "step": 2,
+                        "image": "telas/vendas-excluir-confirmar.png",
+                        "children": [
+                          {
+                            "type": "screen",
+                            "title": "Venda excluída",
+                            "step": 3,
+                            "image": "telas/vendas-excluir-sucesso.png",
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

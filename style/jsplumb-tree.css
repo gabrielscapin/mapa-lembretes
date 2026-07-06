@@ -1,0 +1,38 @@
+.window {
+    width:280px;
+    box-sizing: border-box;
+    height: auto;
+    z-index:20;
+    position:absolute;
+    padding: 20px 80px 20px 0;
+}
+
+.window.validacao {
+    background-color: #ccc;
+    box-shadow: none;
+}
+
+.hidden {
+    display: none;
+}
+
+.collapser {
+    cursor: pointer;
+    border:none;
+    z-index:21;
+    border-radius: 6px;
+}
+
+.errorWindow {
+    border: 2px solid red;
+}
+
+#treemain {
+    height:auto;
+    width: 100%;
+    position: relative;
+}
+
+.fancybox__container {
+    --fancybox-bg: rgba(150, 150, 150, 0.8);
+}
