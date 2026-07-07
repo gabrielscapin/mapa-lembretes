@@ -1,0 +1,37 @@
+{
+  "flowTitle": "Teste",
+  "root": {
+    "type": "screen",
+    "title": "Ajustes",
+    "step": 2,
+    "image": [
+      "telas/ajustes1.png",
+      "telas/ajustes2.png"
+    ],
+    "children": [
+      {
+        "type": "action",
+        "title": "Editar nome da empresa",
+        "icon": "icon-arrow-right",
+        "children": []
+      }
+    ]
+  },
+  {
+    "type": "screen",
+    "title": "Ajustes",
+    "step": 2,
+    "image": [
+      "telas/ajustes1.png",
+      "telas/ajustes2.png"
+    ],
+    "children": [
+      {
+        "type": "action",
+        "title": "Editar nome da empresa",
+        "icon": "icon-arrow-right",
+        "children": []
+      }
+    ]
+  }
+}
