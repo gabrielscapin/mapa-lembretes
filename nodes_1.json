@@ -218,13 +218,13 @@
                       {
                         "type": "screen",
                         "title": "Adicionar imagem",
-                        "step": 2,
+                        "step": 0,
                         "image": "telas/novolembrete-24.png",
                         "children": [
                           {
                             "type": "screen",
                             "title": "Câmera",
-                            "step": 3,
+                            "step": 1,
                             "image": "telas/novolembrete-25.png",
                             "children": [
                               {
@@ -236,11 +236,10 @@
                                   {
                                     "type": "screen",
                                     "title": "Foto adicionada",
-                                    "step": 1,
+                                    "step": 3,
                                     "image": "telas/novolembrete-27.png",
                                     "children": []
                                   }
-
                                 ]
                               }
                             ]
@@ -259,7 +258,7 @@
                   {
                     "type": "screen",
                     "title": "Lembrete adicionado",
-                    "step": 0,
+                    "step": 2,
                     "image": "telas/novolembrete-28.png",
                     "children": []
                   }

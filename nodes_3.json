@@ -3,7 +3,7 @@
   "root": {
     "type": "screen",
     "title": "Início",
-    "step": 2,
+    "step": 3,
     "image": [
       "telas/lista-0.png"
     ],
@@ -17,19 +17,19 @@
           {
             "type": "screen",
             "title": "Opções de lista",
-            "step": 2,
+            "step": 1,
             "image": "telas/lista-2.png",
             "children": [
               {
                 "type": "screen",
                 "title": "Seleção de lista inteligente",
-                "step": 2,
+                "step": 0,
                 "image": "telas/lista-3.png",
                 "children": [
                   {
                     "type": "screen",
                     "title": "Editar filtros",
-                    "step": 2,
+                    "step": 1,
                     "image": "telas/lista-4.png",
                     "children": [
                       {
@@ -54,7 +54,7 @@
                           {
                             "type": "screen",
                             "title": "Opções",
-                            "step": 2,
+                            "step": 3,
                             "image": "telas/lista-6.png",
                             "children": [
                               {
@@ -67,19 +67,19 @@
                               {
                                 "type": "screen",
                                 "title": "Qualquer etiqueta selecionada",
-                                "step": 2,
+                                "step": 1,
                                 "image": "telas/lista-8.png",
                                 "children": [
                                   {
                                     "type": "screen",
                                     "title": "Criar nova etiqueta",
-                                    "step": 2,
+                                    "step": 0,
                                     "image": "telas/lista-9.png",
                                     "children": [
                                       {
                                         "type": "screen",
                                         "title": "Etiqueta criada",
-                                        "step": 2,
+                                        "step": 1,
                                         "image": "telas/lista-10.png",
                                         "children": []
                                       }
@@ -97,7 +97,7 @@
                               {
                                 "type": "screen",
                                 "title": "Nenhuma etiqueta",
-                                "step": 2,
+                                "step": 3,
                                 "image": "telas/lista-12.png",
                                 "children": []
                               }
@@ -119,21 +119,21 @@
                               {
                                 "type": "screen",
                                 "title": "Qualquer",
-                                "step": 2,
+                                "step": 1,
                                 "image": "telas/lista-14.png",
                                 "children": []
                               },
                               {
                                 "type": "screen",
                                 "title": "Hoje",
-                                "step": 2,
+                                "step": 0,
                                 "image": "telas/lista-15.png",
                                 "children": []
                               },
                               {
                                 "type": "screen",
                                 "title": "Em uma data",
-                                "step": 2,
+                                "step": 1,
                                 "image": "telas/lista-16.png",
                                 "children": []
                               },
@@ -147,7 +147,7 @@
                               {
                                 "type": "screen",
                                 "title": "Após uma data",
-                                "step": 2,
+                                "step": 3,
                                 "image": "telas/lista-18.png",
                                 "children": []
                               },
@@ -160,7 +160,7 @@
                                   {
                                     "type": "screen",
                                     "title": "Intervalo específico (Até)",
-                                    "step": 2,
+                                    "step": 1,
                                     "image": "telas/lista-20.png",
                                     "children": []
                                   }
@@ -170,14 +170,14 @@
                               {
                                 "type": "screen",
                                 "title": "Intervalo relativo",
-                                "step": 2,
+                                "step": 0,
                                 "image": "telas/lista-21.png",
                                 "children": []
                               },
                               {
                                 "type": "screen",
                                 "title": "Sem data",
-                                "step": 2,
+                                "step": 1,
                                 "image": "telas/lista-22.png",
                                 "children": []
                               }
@@ -199,7 +199,7 @@
                               {
                                 "type": "screen",
                                 "title": "Qualquer",
-                                "step": 2,
+                                "step": 3,
                                 "image": "telas/lista-24.png",
                                 "children": []
                               },
@@ -213,21 +213,21 @@
                               {
                                 "type": "screen",
                                 "title": "Tarde",
-                                "step": 2,
+                                "step": 1,
                                 "image": "telas/lista-26.png",
                                 "children": []
                               },
                               {
                                 "type": "screen",
                                 "title": "Noite",
-                                "step": 2,
+                                "step": 0,
                                 "image": "telas/lista-27.png",
                                 "children": []
                               },
                               {
                                 "type": "screen",
                                 "title": "Sem data",
-                                "step": 2,
+                                "step": 1,
                                 "image": "telas/lista-28.png",
                                 "children": []
                               }
@@ -249,7 +249,7 @@
                               {
                                 "type": "screen",
                                 "title": "Específica",
-                                "step": 2,
+                                "step": 3,
                                 "image": "telas/lista-30.png",
                                 "children": [
                                   {
@@ -261,7 +261,7 @@
                                       {
                                         "type": "screen",
                                         "title": "Personalizada escolhida",
-                                        "step": 2,
+                                        "step": 1,
                                         "image": "telas/lista-32.png",
                                         "children": []
                                       }
@@ -272,7 +272,7 @@
                               {
                                 "type": "screen",
                                 "title": "Sem localização",
-                                "step": 2,
+                                "step": 0,
                                 "image": "telas/lista-33.png",
                                 "children": []
                               }
@@ -288,7 +288,7 @@
                           {
                             "type": "screen",
                             "title": "Opções",
-                            "step": 2,
+                            "step": 1,
                             "image": "telas/lista-34.png",
                             "children": [
                               {
@@ -301,7 +301,7 @@
                               {
                                 "type": "screen",
                                 "title": "Não sinalizada",
-                                "step": 2,
+                                "step": 3,
                                 "image": "telas/lista-36.png",
                                 "children": []
                               }
@@ -323,21 +323,21 @@
                               {
                                 "type": "screen",
                                 "title": "Qualquer",
-                                "step": 2,
+                                "step": 1,
                                 "image": "telas/lista-38.png",
                                 "children": []
                               },
                               {
                                 "type": "screen",
                                 "title": "Baixa",
-                                "step": 2,
+                                "step": 0,
                                 "image": "telas/lista-39.png",
                                 "children": []
                               },
                               {
                                 "type": "screen",
                                 "title": "Média",
-                                "step": 2,
+                                "step": 1,
                                 "image": "telas/lista-40.png",
                                 "children": []
                               },
@@ -351,7 +351,7 @@
                               {
                                 "type": "screen",
                                 "title": "Nenhuma prioridade",
-                                "step": 2,
+                                "step": 3,
                                 "image": "telas/lista-42.png",
                                 "children": []
                               }
@@ -373,13 +373,13 @@
                               {
                                 "type": "screen",
                                 "title": "Incluir",
-                                "step": 2,
+                                "step": 1,
                                 "image": "telas/lista-44.png",
                                 "children": [
                                   {
                                     "type": "screen",
                                     "title": "Lista incluida",
-                                    "step": 2,
+                                    "step": 0,
                                     "image": "telas/lista-45.png",
                                     "children": []
                                   }
@@ -388,7 +388,7 @@
                               {
                                 "type": "screen",
                                 "title": "Excluir",
-                                "step": 2,
+                                "step": 1,
                                 "image": "telas/lista-46.png",
                                 "children": [
                                   {
@@ -413,7 +413,7 @@
           {
             "type": "screen",
             "title": "Lista criada com sucesso",
-            "step": 2,
+            "step": 3,
             "image": "telas/lista-48.png",
             "children": []
           }

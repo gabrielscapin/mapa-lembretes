@@ -3,7 +3,7 @@
   "root": {
     "type": "screen",
     "title": "Início",
-    "step": 2,
+    "step": 3,
     "image": "telas/gestaolembrete-0.png",
     "children": [
       {
@@ -15,7 +15,7 @@
           {
             "type": "screen",
             "title": "Adição rápida",
-            "step": 2,
+            "step": 1,
             "image": [
               "telas/gestaolembrete-2.png"
             ],
@@ -23,7 +23,7 @@
               {
                 "type": "screen",
                 "title": "Adição rápida concluída",
-                "step": 2,
+                "step": 0,
                 "image": [
                   "telas/gestaolembrete-3.png"
                 ],
@@ -35,7 +35,7 @@
           {
             "type": "screen",
             "title": "Opções do lembrete",
-            "step": 2,
+            "step": 1,
             "image": [
               "telas/gestaolembrete-4a.png",
               "telas/gestaolembrete-4b.png"
@@ -66,7 +66,7 @@
                   {
                     "type": "screen",
                     "title": "Sinalização anulada",
-                    "step": 2,
+                    "step": 3,
                     "image": [
                       "telas/gestaolembrete-6.png"
                     ],
@@ -90,7 +90,7 @@
                       {
                         "type": "screen",
                         "title": "Lembretes apagados",
-                        "step": 2,
+                        "step": 1,
                         "image": [
                           "telas/gestaolembrete-8.png"
                         ],
@@ -98,7 +98,7 @@
                           {
                             "type": "screen",
                             "title": "Opções",
-                            "step": 2,
+                            "step": 0,
                             "image": [
                               "telas/gestaolembrete-9.png"
                             ],
@@ -111,7 +111,7 @@
                                   {
                                     "type": "screen",
                                     "title": "Mover para",
-                                    "step": 2,
+                                    "step": 1,
                                     "image": [
                                       "telas/gestaolembrete-10.png"
                                     ],
@@ -137,7 +137,7 @@
                                   {
                                     "type": "screen",
                                     "title": "Confirmação",
-                                    "step": 2,
+                                    "step": 3,
                                     "image": [
                                       "telas/gestaolembrete-11.png"
                                     ],
@@ -171,7 +171,7 @@
                   {
                     "type": "screen",
                     "title": "Lembrete concluído",
-                    "step": 2,
+                    "step": 1,
                     "image": [
                       "telas/gestaolembrete-13.png"
                     ],
@@ -187,7 +187,7 @@
                   {
                     "type": "screen",
                     "title": "Opções para data limite",
-                    "step": 2,
+                    "step": 0,
                     "image": [
                       "telas/gestaolembrete-14.png"
                     ],
@@ -195,7 +195,7 @@
                       {
                         "type": "screen",
                         "title": "Data personalizada",
-                        "step": 2,
+                        "step": 1,
                         "image": [
                           "telas/gestaolembrete-15.png"
                         ],
@@ -224,7 +224,7 @@
                   {
                     "type": "screen",
                     "title": "Com alarme urgente",
-                    "step": 2,
+                    "step": 3,
                     "image": [
                       "telas/gestaolembrete-17.png"
                     ],
@@ -248,7 +248,7 @@
                       {
                         "type": "screen",
                         "title": "Lembrete movido",
-                        "step": 2,
+                        "step": 1,
                         "image": [
                           "telas/gestaolembrete-19.png"
                         ],
@@ -266,7 +266,7 @@
                   {
                     "type": "screen",
                     "title": "Seções criadas",
-                    "step": 2,
+                    "step": 0,
                     "image": [
                       "telas/gestaolembrete-20.png"
                     ],
@@ -274,7 +274,7 @@
                       {
                         "type": "screen",
                         "title": "Nomes das seções",
-                        "step": 2,
+                        "step": 1,
                         "image": [
                           "telas/gestaolembrete-21.png"
                         ],
@@ -302,7 +302,7 @@
                   {
                     "type": "screen",
                     "title": "Opções",
-                    "step": 2,
+                    "step": 3,
                     "image": [
                       "telas/gestaolembrete-23.png"
                     ],
@@ -318,7 +318,7 @@
                           {
                             "type": "screen",
                             "title": "Novas etiquetas",
-                            "step": 2,
+                            "step": 1,
                             "image": [
                               "telas/gestaolembrete-25.png"
                             ],
@@ -326,7 +326,7 @@
                               {
                                 "type": "screen",
                                 "title": "Etiquetas adicionadas",
-                                "step": 2,
+                                "step": 0,
                                 "image": [
                                   "telas/gestaolembrete-26.png"
                                 ],
@@ -348,7 +348,7 @@
                   {
                     "type": "screen",
                     "title": "Subtarefa confirmada",
-                    "step": 2,
+                    "step": 1,
                     "image": [
                       "telas/gestaolembrete-27.png"
                     ],
@@ -372,7 +372,7 @@
                       {
                         "type": "screen",
                         "title": "Prioridade Baixa",
-                        "step": 2,
+                        "step": 3,
                         "image": [
                           "telas/gestaolembrete-29.png"
                         ],
@@ -390,7 +390,7 @@
                       {
                         "type": "screen",
                         "title": "Prioridade Alta",
-                        "step": 2,
+                        "step": 1,
                         "image": [
                           "telas/gestaolembrete-31.png"
                         ],
@@ -408,7 +408,7 @@
                   {
                     "type": "screen",
                     "title": "Novo lembrete a partir do clipboard",
-                    "step": 2,
+                    "step": 0,
                     "image": [
                       "telas/gestaolembrete-32.png"
                     ],
@@ -416,7 +416,7 @@
                       {
                         "type": "screen",
                         "title": "Lembrete colado",
-                        "step": 2,
+                        "step": 1,
                         "image": [
                           "telas/gestaolembrete-33.png"
                         ],

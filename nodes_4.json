@@ -1,0 +1,325 @@
+{
+  "flowTitle": "Gestão de lista",
+  "root": {
+    "type": "screen",
+    "title": "Início",
+    "step": 3,
+    "image": [
+      "telas/gestaolista-0.png"
+    ],
+    "children": [
+      {
+        "type": "screen",
+        "title": "Opções",
+        "step": 2,
+        "image": [
+          "telas/gestaolista-1.png"
+        ],
+        "children": [
+          {
+            "type": "action",
+            "title": "Ver como colunas",
+            "icon": "icon-arrow-right",
+            "children": []
+          },
+          {
+            "type": "action",
+            "title": "Mostrar informações",
+            "icon": "icon-arrow-right",
+            "children": [
+              {
+                "type": "screen",
+                "title": "Informações da lista",
+                "step": 1,
+                "image": [
+                  "telas/gestaolista-3.png"
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "action",
+            "title": "Selecionar lembretes",
+            "icon": "icon-arrow-right",
+            "children": [
+              {
+                "type": "screen",
+                "title": "Selecionar lembretes",
+                "step": 0,
+                "image": [
+                  "telas/gestaolista-4.png"
+                ],
+                "children": [
+                  {
+                    "type": "screen",
+                    "title": "Lembretes selecionados",
+                    "step": 3,
+                    "image": [
+                      "telas/gestaolista-5.png"
+                    ],
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "action",
+            "title": "Nova seção",
+            "icon": "icon-arrow-right",
+            "children": [
+              {
+                "type": "screen",
+                "title": "Nova seção",
+                "step": 1,
+                "image": [
+                  "telas/gestaolista-6.png"
+                ],
+                "children": [
+                  {
+                    "type": "screen",
+                    "title": "Título da nova seção ",
+                    "step": 2,
+                    "image": [
+                      "telas/gestaolista-7.png"
+                    ],
+                    "children": [
+                      {
+                        "type": "screen",
+                        "title": "Segunda nova seção",
+                        "step": 3,
+                        "image": [
+                          "telas/gestaolista-8.png"
+                        ],
+                        "children": [
+                          {
+                            "type": "screen",
+                            "title": "Novas seções criadas",
+                            "step": 2,
+                            "image": [
+                              "telas/gestaolista-9.png"
+                            ],
+                            "children": [
+                              {
+                                "type": "screen",
+                                "title": "Gerenciar seções",
+                                "step": 1,
+                                "image": [
+                                  "telas/gestaolista-10.png"
+                                ],
+                                "children": [
+                                  {
+                                    "type": "screen",
+                                    "title": "Editar seções",
+                                    "step": 0,
+                                    "image": [
+                                      "telas/gestaolista-11.png"
+                                    ],
+                                    "children": []
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "action",
+            "title": "Ordenar por",
+            "icon": "icon-arrow-right",
+            "children": [
+              {
+                "type": "screen",
+                "title": "Opções",
+                "step": 1,
+                "image": [
+                  "telas/gestaolista-12.png"
+                ],
+                "children": [
+                  {
+                    "type": "screen",
+                    "title": "Data limite",
+                    "step": 2,
+                    "image": [
+                      "telas/gestaolista-13.png"
+                    ],
+                    "children": []
+                  },
+                  {
+                    "type": "screen",
+                    "title": "Data de criação",
+                    "step": 3,
+                    "image": [
+                      "telas/gestaolista-14.png"
+                    ],
+                    "children": []
+                  },
+                  {
+                    "type": "screen",
+                    "title": "Prioridade",
+                    "step": 2,
+                    "image": [
+                      "telas/gestaolista-15.png"
+                    ],
+                    "children": []
+                  },
+                  {
+                    "type": "screen",
+                    "title": "Título",
+                    "step": 1,
+                    "image": [
+                      "telas/gestaolista-16.png"
+                    ],
+                    "children": []
+                  }
+
+                ]
+              }
+
+            ]
+          },
+          {
+            "type": "action",
+            "title": "Mostrar concluídos",
+            "icon": "icon-arrow-right",
+            "children": [
+              {
+                "type": "screen",
+                "title": "Lembretes concluídos",
+                "step": 0,
+                "image": [
+                  "telas/gestaolista-17.png"
+                ],
+                "children": [
+                  {
+                    "type": "screen",
+                    "title": "Opção apagar",
+                    "step": 1,
+                    "image": [
+                      "telas/gestaolista-18.png"
+                    ],
+                    "children": [
+                      {
+                        "type": "screen",
+                        "title": "Confirmar",
+                        "step": 2,
+                        "image": [
+                          "telas/gestaolista-19.png"
+                        ],
+                        "children": [
+                          {
+                            "type": "screen",
+                            "title": "Concluídos apagados",
+                            "step": 3,
+                            "image": [
+                              "telas/gestaolista-20.png"
+                            ],
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "action",
+            "title": "Salvar como modelo",
+            "icon": "icon-arrow-right",
+            "children": [
+              {
+                "type": "screen",
+                "title": "Salvar como modelo",
+                "step": 2,
+                "image": [
+                  "telas/gestaolista-21.png"
+                ],
+                "children": [
+                  {
+                    "type": "screen",
+                    "title": "Modelos salvo",
+                    "step": 1,
+                    "image": [
+                      "telas/gestaolista-22.png"
+                    ],
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "action",
+            "title": "Imprimir",
+            "icon": "icon-arrow-right",
+            "children": [
+              {
+                "type": "screen",
+                "title": "Opções de imprimir",
+                "step": 0,
+                "image": [
+                  "telas/gestaolista-23.png"
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "action",
+            "title": "Apagar lista",
+            "icon": "icon-arrow-right",
+            "children": [
+              {
+                "type": "screen",
+                "title": "Confirmar",
+                "step": 1,
+                "image": [
+                  "telas/gestaolista-24.png"
+                ],
+                "children": [
+                  {
+                    "type": "screen",
+                    "title": "Exibir lista 'Apagados'",
+                    "step": 2,
+                    "image": [
+                      "telas/gestaolista-25.png"
+                    ],
+                    "children": [
+                      {
+                        "type": "screen",
+                        "title": "Lista 'Apagados'",
+                        "step": 3,
+                        "image": [
+                          "telas/gestaolista-26.png"
+                        ],
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "screen",
+        "title": "Compartilhar",
+        "step": 2,
+        "image": [
+          "telas/gestaolista-2.png"
+        ],
+        "children": []
+      }
+    ]
+  }
+}

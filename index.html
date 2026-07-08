@@ -16,17 +16,26 @@
   <div class="flex min-h-screen flex-col">
     <header class="border border-white fixed top-0 right-0 left-0 z-50 bg-white/70 backdrop-blur-sm shadow-black/5 shadow-xl px-9 py-3 flex gap-3 justify-between items-center">
       <h1 class="text-lg font-semibold h-10 leading-10">Lembretes App</h1>
-      <el-select id="flowSelect" name="selected" value="1" class="w-64 block">
-        <button type="button" class="grid w-full cursor-default grid-cols-1 rounded-md bg-white py-1.5 pr-2 pl-3 text-left text-gray-900 outline-1 -outline-offset-1 outline-gray-300 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-emerald-600 sm:text-sm/6">
-          <el-selectedcontent class="col-start-1 row-start-1 flex items-center gap-3 pr-6">
-            <span id="flowSelectLabel" class="block truncate">Flow Title</span>
-          </el-selectedcontent>
-          <svg viewBox="0 0 16 16" fill="currentColor" data-slot="icon" aria-hidden="true" class="col-start-1 row-start-1 size-5 self-center justify-self-end text-gray-500 sm:size-4">
-            <path d="M5.22 10.22a.75.75 0 0 1 1.06 0L8 11.94l1.72-1.72a.75.75 0 1 1 1.06 1.06l-2.25 2.25a.75.75 0 0 1-1.06 0l-2.25-2.25a.75.75 0 0 1 0-1.06ZM10.78 5.78a.75.75 0 0 1-1.06 0L8 4.06 6.28 5.78a.75.75 0 0 1-1.06-1.06l2.25-2.25a.75.75 0 0 1 1.06 0l2.25 2.25a.75.75 0 0 1 0 1.06Z" clip-rule="evenodd" fill-rule="evenodd" />
-          </svg>
+      <div class="flex gap-3">
+        <button type="button" class="inline-flex items-center rounded-md bg-white px-3 py-2 text-sm font-semibold text-gray-900 shadow-xs inset-ring inset-ring-gray-300 hover:bg-gray-50">
+          <div class="icon-minus"></div>
         </button>
-        <el-options id="flowSelectOptions" anchor="bottom start" popover class="max-h-56 w-(--button-width) overflow-auto rounded-md bg-white px-2 py-2 text-base shadow-lg outline-1 outline-black/5 [--anchor-gap:--spacing(1)] data-leave:transition data-leave:transition-discrete data-leave:duration-100 data-leave:ease-in data-closed:data-leave:opacity-0 sm:text-sm"></el-options>
-      </el-select>
+        <button type="button" class="inline-flex items-center rounded-md bg-white px-3 py-2 text-sm font-semibold text-gray-900 shadow-xs inset-ring inset-ring-gray-300 hover:bg-gray-50">
+          <div class="icon-plus"></div>
+        </button>
+        <el-select id="flowSelect" name="selected" value="1" class="w-64 block">
+          <button type="button" class="grid w-full cursor-default grid-cols-1 rounded-md bg-white py-1.5 pr-2 pl-3 text-left text-gray-900 outline-1 -outline-offset-1 outline-gray-300 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-emerald-600 sm:text-sm/6">
+            <el-selectedcontent class="col-start-1 row-start-1 flex items-center gap-3 pr-6">
+              <span id="flowSelectLabel" class="block truncate">Flow Title</span>
+            </el-selectedcontent>
+            <svg viewBox="0 0 16 16" fill="currentColor" data-slot="icon" aria-hidden="true" class="col-start-1 row-start-1 size-5 self-center justify-self-end text-gray-500 sm:size-4">
+              <path d="M5.22 10.22a.75.75 0 0 1 1.06 0L8 11.94l1.72-1.72a.75.75 0 1 1 1.06 1.06l-2.25 2.25a.75.75 0 0 1-1.06 0l-2.25-2.25a.75.75 0 0 1 0-1.06ZM10.78 5.78a.75.75 0 0 1-1.06 0L8 4.06 6.28 5.78a.75.75 0 0 1-1.06-1.06l2.25-2.25a.75.75 0 0 1 1.06 0l2.25 2.25a.75.75 0 0 1 0 1.06Z" clip-rule="evenodd" fill-rule="evenodd" />
+            </svg>
+          </button>
+          <el-options id="flowSelectOptions" anchor="bottom start" popover class="max-h-56 w-(--button-width) overflow-auto rounded-md bg-white px-2 py-2 text-base shadow-lg outline-1 outline-black/5 [--anchor-gap:--spacing(1)] data-leave:transition data-leave:transition-discrete data-leave:duration-100 data-leave:ease-in data-closed:data-leave:opacity-0 sm:text-sm"></el-options>
+        </el-select>
+      </div>
+      
     </header>
 
     <div class="flex flex-1">
@@ -41,9 +50,10 @@
   </div>
   <script>
     window.flowFiles = [
-      'nodes_3.json',
+      'nodes_1.json',
       'nodes_2.json',
-      'nodes_1.json'
+      'nodes_4.json',
+      'nodes_4.json'
     ];
   </script>
   <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
