@@ -1,209 +1,267 @@
 {
-  "flowTitle": "Vendas",
+  "flowTitle": "Cadastrar lembrete",
   "root": {
     "type": "screen",
-    "title": "Loading",
-    "step": 1,
-    "image": "telas/tela-0.png",
+    "title": "Início",
+    "step": 3,
+    "image": "telas/inicio.png",
     "children": [
       {
         "type": "screen",
-        "title": "Lista de vendas",
+        "title": "Novo lembrete",
         "step": 2,
         "image": [
-          "telas/vendas-lista1.png",
-          "telas/vendas-lista2.png"
+          "telas/novolembrete-1.png"
         ],
         "children": [
           {
-            "type": "action",
-            "title": "Buscar",
-            "icon": "icon-arrow-right",
+            "type": "screen",
+            "title": "Preencher campos",
+            "step": 1,
+            "image": [
+              "telas/novolembrete-2.png"
+            ],
             "children": [
               {
-                "type": "screen",
-                "title": "Buscar",
-                "step": 3,
-                "image": "telas/vendas-buscar.png",
+                "type": "action",
+                "title": "Data e hora",
+                "icon": "icon-arrow-right",
                 "children": [
                   {
                     "type": "screen",
-                    "title": "Sem resultado",
-                    "step": 2,
-                    "image": "telas/vendas-buscar-negativo.png",
+                    "title": "Data",
+                    "step": 0,
+                    "image": "telas/novolembrete-3.png",
                     "children": []
                   },
                   {
                     "type": "screen",
-                    "title": "Resultados no mês",
+                    "title": "Horário",
                     "step": 1,
-                    "image": "telas/vendas-buscar-positivo-mes.png",
+                    "image": "telas/novolembrete-4.png",
                     "children": [
                       {
                         "type": "screen",
-                        "title": "Todos os resultados",
+                        "title": "Fuso horário",
                         "step": 2,
                         "image": [
-                          "telas/vendas-buscar-positivo-todos1.png",
-                          "telas/vendas-buscar-positivo-todos2.png"
+                          "telas/novolembrete-5.png"
                         ],
-                        "children": []
+                        "children": [
+                          {
+                            "type": "screen",
+                            "title": "Buscar fuso",
+                            "step": 3,
+                            "image": [
+                              "telas/novolembrete-6.png"
+                            ],
+                            "children": []
+                          }
+
+                        ]
                       }
                     ]
                   },
                   {
                     "type": "screen",
-                    "title": "Selecionar período",
-                    "step": 3,
-                    "image": "telas/vendas-buscar-seletor.png",
+                    "title": "Urgência",
+                    "step": 2,
+                    "image": "telas/novolembrete-7.png",
                     "children": []
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "type": "action",
-            "title": "Adicionar",
-            "icon": "icon-arrow-right",
-            "children": [
-              {
-                "type": "screen",
-                "title": "Adicionar venda",
-                "step": 2,
-                "image": "telas/vendas-adicionar.png",
-                "children": [
+                  },
                   {
                     "type": "screen",
-                    "title": "Venda adicionada",
+                    "title": "Repetição",
                     "step": 1,
-                    "image": "telas/vendas-adicionar-sucesso.png",
-                    "children": []
+                    "image": "telas/novolembrete-8.png",
+                    "children": [
+                      {
+                        "type": "screen",
+                        "title": "Terminar repetição",
+                        "step": 0,
+                        "image": "telas/novolembrete-9.png",
+                        "children": [
+                          {
+                            "type": "screen",
+                            "title": "Selecionar término",
+                            "step": 1,
+                            "image": "telas/novolembrete-10.png",
+                            "children": [
+                              {
+                                "type": "screen",
+                                "title": "Data do término",
+                                "step": 2,
+                                "image": "telas/novolembrete-11.png",
+                                "children": [
+                                  {
+                                    "type": "screen",
+                                    "title": "Selecionar data",
+                                    "step": 3,
+                                    "image": "telas/novolembrete-12.png",
+                                    "children": []
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
                   }
                 ]
-              }
-            ]
-          },
-          {
-            "type": "action",
-            "title": "Selecionar período",
-            "icon": "icon-arrow-right",
-            "children": [
-              {
-                "type": "screen",
-                "title": "Seletor",
-                "step": 2,
-                "image": "telas/vendas-selecionarperiodo.png",
-                "children": []
-              }
-            ]
-          },
-          {
-            "type": "action",
-            "title": "Navegar meses",
-            "icon": "icon-arrow-right",
-            "children": [
-              {
-                "type": "screen",
-                "title": "Mês futuro",
-                "step": 3,
-                "image": "telas/vendas-mesfuturo.png",
-                "children": []
               },
               {
-                "type": "screen",
-                "title": "Mês passado",
-                "step": 2,
-                "image": "telas/vendas-mespassado.png",
-                "children": []
-              }
-            ]
-          },
-          {
-            "type": "action",
-            "title": "Visualizar venda",
-            "icon": "icon-arrow-right",
-            "children": [
-              {
-                "type": "screen",
-                "title": "Detalhes da venda",
-                "step": 1,
-                "image": [
-                  "telas/vendas-detalhes1.png",
-                  "telas/vendas-detalhes2.png"
-                ],
-                "children": [
+                "type": "action",
+                "title": "Mais opções",
+                "icon": "icon-arrow-right",
+                "children":[
                   {
-                    "type": "action",
-                    "title": "Editar",
-                    "icon": "icon-arrow-right",
-                    "children": [
-                      {
-                        "type": "screen",
-                        "title": "Editar venda",
-                        "step": 2,
-                        "image": [
-                          "telas/vendas-editar1.png",
-                          "telas/vendas-editar2.png"
-                        ],
-                        "children": [
-                          {
-                            "type": "screen",
-                            "title": "Edição confirmada",
-                            "step": 3,
-                            "image": "telas/vendas-editar-sucesso.png",
-                            "children": []
-                          }
-                        ]
-                      }
-                    ]
+                    "type": "screen",
+                    "title": "Escolher lista",
+                    "step": 2,
+                    "image": "telas/novolembrete-13.png",
+                    "children": []
                   },
                   {
-                    "type": "action",
-                    "title": "Duplicar",
-                    "icon": "icon-arrow-right",
+                    "type": "screen",
+                    "title": "Detalhes",
+                    "step": 1,
+                    "image": "telas/novolembrete-14.png",
                     "children": [
                       {
                         "type": "screen",
-                        "title": "Duplicar venda",
-                        "step": 2,
-                        "image": [
-                          "telas/vendas-duplicar1.png",
-                          "telas/vendas-duplicar2.png"
-                        ],
-                        "children": [
+                        "title": "Lembrete antecipado",
+                        "step": 0,
+                        "image": "telas/novolembrete-15.png",
+                        "children": []
+                      },
+                      {
+                        "type": "action",
+                        "title": "Organização",
+                        "icon": "icon-arrow-right",
+                        "children":[
                           {
                             "type": "screen",
-                            "title": "Venda duplicada",
+                            "title": "Etiquetas",
                             "step": 1,
-                            "image": "telas/vendas-duplicar-sucesso.png",
+                            "image": [
+                               "telas/novolembrete-16.png",
+                                "telas/novolembrete-17.png"
+                            ],
+                            "children": []
+                          },
+                          {
+                            "type": "screen",
+                            "title": "Sinalizar",
+                            "step": 2,
+                            "image": [
+                              "telas/novolembrete-18.png"
+                            ],
+                            "children": []
+                          },
+                          {
+                            "type": "screen",
+                            "title": "Prioridade",
+                            "step": 3,
+                            "image": [
+                              "telas/novolembrete-19.png"
+                            ],
                             "children": []
                           }
                         ]
-                      }
-                    ]
-                  },
-                  {
-                    "type": "action",
-                    "title": "Excluir",
-                    "icon": "icon-arrow-right",
-                    "children": [
+                      },
+                      {
+                        "type": "action",
+                        "title": "Lugares e pessoas",
+                        "icon": "icon-arrow-right",
+                        "children":[
+                          {
+                            "type": "screen",
+                            "title": "Localização",
+                            "step": 2,
+                            "image": [
+                              "telas/novolembrete-20.png"
+                            ],
+                            "children": [
+                              {
+                                "type": "screen",
+                                "title": "Escolher localização",
+                                "step": 1,
+                                "image": [
+                                  "telas/novolembrete-21.png"
+                                ],
+                                "children": []
+                              }
+                            ]
+                          },
+                          {
+                            "type": "screen",
+                            "title": "Enviar mensagem",
+                            "step": 0,
+                            "image": [
+                              "telas/novolembrete-22.png"
+                            ],
+                            "children": [
+                              {
+                                "type": "screen",
+                                "title": "Escolher contato",
+                                "step": 1,
+                                "image": [
+                                  "telas/novolembrete-23.png"
+                                ],
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
                       {
                         "type": "screen",
-                        "title": "Confirmar",
+                        "title": "Adicionar imagem",
                         "step": 2,
-                        "image": "telas/vendas-excluir-confirmar.png",
+                        "image": "telas/novolembrete-24.png",
                         "children": [
                           {
                             "type": "screen",
-                            "title": "Venda excluída",
+                            "title": "Câmera",
                             "step": 3,
-                            "image": "telas/vendas-excluir-sucesso.png",
-                            "children": []
+                            "image": "telas/novolembrete-25.png",
+                            "children": [
+                              {
+                                "type": "screen",
+                                "title": "Confirmar foto",
+                                "step": 2,
+                                "image": "telas/novolembrete-26.png",
+                                "children": [
+                                  {
+                                    "type": "screen",
+                                    "title": "Foto adicionada",
+                                    "step": 1,
+                                    "image": "telas/novolembrete-27.png",
+                                    "children": []
+                                  }
+
+                                ]
+                              }
+                            ]
                           }
                         ]
                       }
                     ]
+                  }
+                ]
+              },
+              {
+                "type": "action",
+                "title": "Confirmar",
+                "icon": "icon-arrow-right",
+                "children":[
+                  {
+                    "type": "screen",
+                    "title": "Lembrete adicionado",
+                    "step": 0,
+                    "image": "telas/novolembrete-28.png",
+                    "children": []
                   }
                 ]
               }

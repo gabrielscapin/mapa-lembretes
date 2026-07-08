@@ -2,7 +2,7 @@
 
 cd "$(dirname "$0")" || exit 1
 
-PORT="${1:-8001}"
+PORT="${1:-8002}"
 CODEX_PYTHON="/Users/gabriel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3"
 
 if command -v python3 >/dev/null 2>&1; then

@@ -1,161 +1,420 @@
 {
-  "flowTitle": "Ajustes",
+  "flowTitle": "Cadastrar lista",
   "root": {
     "type": "screen",
-    "title": "Ajustes",
+    "title": "Início",
     "step": 2,
     "image": [
-      "telas/ajustes1.png",
-      "telas/ajustes2.png"
+      "telas/lista-0.png"
     ],
     "children": [
       {
-        "type": "action",
-        "title": "Editar nome da empresa",
-        "icon": "icon-arrow-right",
+        "type": "screen",
+        "title": "Nova lista",
+        "step": 2,
+        "image": "telas/lista-1.png",
         "children": [
           {
             "type": "screen",
-            "title": "Editar nome",
+            "title": "Opções de lista",
             "step": 2,
-            "image": "telas/ajustes-nome.png",
-            "children": []
-          }
-        ]
-      },
-      {
-        "type": "action",
-        "title": "Editar CNPJ",
-        "icon": "icon-arrow-right",
-        "children": [
-          {
-            "type": "screen",
-            "title": "Editar CNPJ",
-            "step": 2,
-            "image": "telas/ajustes-cnpj.png",
-            "children": []
-          }
-        ]
-      },
-      {
-        "type": "action",
-        "title": "Ajustar limite",
-        "icon": "icon-arrow-right",
-        "children": [
-          {
-            "type": "screen",
-            "title": "Limite do MEI",
-            "step": 2,
-            "image": "telas/ajustes-limite.png",
-            "children": []
-          }
-        ]
-      },
-      {
-        "type": "action",
-        "title": "Exportar vendas",
-        "icon": "icon-arrow-right",
-        "children": [
-          {
-            "type": "screen",
-            "title": "Exportar vendas",
-            "step": 1,
-            "image": "telas/ajustes-exportar.png",
-            "children": []
-          }
-        ]
-      },
-      {
-        "type": "action",
-        "title": "Importar vendas",
-        "icon": "icon-arrow-right",
-        "children": [
-          {
-            "type": "screen",
-            "title": "Importar vendas",
-            "step": 1,
-            "image": "telas/ajustes-importar.png",
+            "image": "telas/lista-2.png",
             "children": [
               {
-                "type": "action",
-                "title": "Selecionar arquivo",
-                "icon": "icon-arrow-right",
+                "type": "screen",
+                "title": "Seleção de lista inteligente",
+                "step": 2,
+                "image": "telas/lista-3.png",
                 "children": [
                   {
                     "type": "screen",
-                    "title": "Selecionar",
-                    "step": 1,
-                    "image": "telas/ajustes-importar-selecionar.png",
+                    "title": "Editar filtros",
+                    "step": 2,
+                    "image": "telas/lista-4.png",
                     "children": [
                       {
-                        "type": "screen",
-                        "title": "Confirmar",
-                        "step": 1,
-                        "image": "telas/ajustes-importar-confirmar.png",
+                        "type": "action",
+                        "title": "Regra dos filtros",
+                        "icon": "icon-arrow-right",
                         "children": [
                           {
                             "type": "screen",
-                            "title": "Vendas importadas",
-                            "step": 1,
-                            "image": "telas/ajustes-importar-sucesso.png",
+                            "title": "Especificar correspondência",
+                            "step": 2,
+                            "image": "telas/lista-5.png",
                             "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "type": "action",
+                        "title": "Etiquetas",
+                        "icon": "icon-arrow-right",
+                        "children": [
+                          {
+                            "type": "screen",
+                            "title": "Opções",
+                            "step": 2,
+                            "image": "telas/lista-6.png",
+                            "children": [
+                              {
+                                "type": "screen",
+                                "title": "Qualquer etiqueta",
+                                "step": 2,
+                                "image": "telas/lista-7.png",
+                                "children": []
+                              },
+                              {
+                                "type": "screen",
+                                "title": "Qualquer etiqueta selecionada",
+                                "step": 2,
+                                "image": "telas/lista-8.png",
+                                "children": [
+                                  {
+                                    "type": "screen",
+                                    "title": "Criar nova etiqueta",
+                                    "step": 2,
+                                    "image": "telas/lista-9.png",
+                                    "children": [
+                                      {
+                                        "type": "screen",
+                                        "title": "Etiqueta criada",
+                                        "step": 2,
+                                        "image": "telas/lista-10.png",
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "type": "screen",
+                                "title": "Todas as etiquetas selecionadas",
+                                "step": 2,
+                                "image": "telas/lista-11.png",
+                                "children": []
+                              },
+                              {
+                                "type": "screen",
+                                "title": "Nenhuma etiqueta",
+                                "step": 2,
+                                "image": "telas/lista-12.png",
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "type": "action",
+                        "title": "Data",
+                        "icon": "icon-arrow-right",
+                        "children": [
+                          {
+                            "type": "screen",
+                            "title": "Opções",
+                            "step": 2,
+                            "image": "telas/lista-13.png",
+                            "children": [
+                              {
+                                "type": "screen",
+                                "title": "Qualquer",
+                                "step": 2,
+                                "image": "telas/lista-14.png",
+                                "children": []
+                              },
+                              {
+                                "type": "screen",
+                                "title": "Hoje",
+                                "step": 2,
+                                "image": "telas/lista-15.png",
+                                "children": []
+                              },
+                              {
+                                "type": "screen",
+                                "title": "Em uma data",
+                                "step": 2,
+                                "image": "telas/lista-16.png",
+                                "children": []
+                              },
+                              {
+                                "type": "screen",
+                                "title": "Antes de uma data",
+                                "step": 2,
+                                "image": "telas/lista-17.png",
+                                "children": []
+                              },
+                              {
+                                "type": "screen",
+                                "title": "Após uma data",
+                                "step": 2,
+                                "image": "telas/lista-18.png",
+                                "children": []
+                              },
+                              {
+                                "type": "screen",
+                                "title": "Intervalo específico (De)",
+                                "step": 2,
+                                "image": "telas/lista-19.png",
+                                "children": [
+                                  {
+                                    "type": "screen",
+                                    "title": "Intervalo específico (Até)",
+                                    "step": 2,
+                                    "image": "telas/lista-20.png",
+                                    "children": []
+                                  }
+
+                                ]
+                              },
+                              {
+                                "type": "screen",
+                                "title": "Intervalo relativo",
+                                "step": 2,
+                                "image": "telas/lista-21.png",
+                                "children": []
+                              },
+                              {
+                                "type": "screen",
+                                "title": "Sem data",
+                                "step": 2,
+                                "image": "telas/lista-22.png",
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "type": "action",
+                        "title": "Horário",
+                        "icon": "icon-arrow-right",
+                        "children": [
+                          {
+                            "type": "screen",
+                            "title": "Opções",
+                            "step": 2,
+                            "image": "telas/lista-23.png",
+                            "children": [
+                              {
+                                "type": "screen",
+                                "title": "Qualquer",
+                                "step": 2,
+                                "image": "telas/lista-24.png",
+                                "children": []
+                              },
+                              {
+                                "type": "screen",
+                                "title": "Manhã",
+                                "step": 2,
+                                "image": "telas/lista-25.png",
+                                "children": []
+                              },
+                              {
+                                "type": "screen",
+                                "title": "Tarde",
+                                "step": 2,
+                                "image": "telas/lista-26.png",
+                                "children": []
+                              },
+                              {
+                                "type": "screen",
+                                "title": "Noite",
+                                "step": 2,
+                                "image": "telas/lista-27.png",
+                                "children": []
+                              },
+                              {
+                                "type": "screen",
+                                "title": "Sem data",
+                                "step": 2,
+                                "image": "telas/lista-28.png",
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "type": "action",
+                        "title": "Localização",
+                        "icon": "icon-arrow-right",
+                        "children": [
+                          {
+                            "type": "screen",
+                            "title": "Opções",
+                            "step": 2,
+                            "image": "telas/lista-29.png",
+                            "children": [
+                              {
+                                "type": "screen",
+                                "title": "Específica",
+                                "step": 2,
+                                "image": "telas/lista-30.png",
+                                "children": [
+                                  {
+                                    "type": "screen",
+                                    "title": "Personalizada",
+                                    "step": 2,
+                                    "image": "telas/lista-31.png",
+                                    "children": [
+                                      {
+                                        "type": "screen",
+                                        "title": "Personalizada escolhida",
+                                        "step": 2,
+                                        "image": "telas/lista-32.png",
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "type": "screen",
+                                "title": "Sem localização",
+                                "step": 2,
+                                "image": "telas/lista-33.png",
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "type": "action",
+                        "title": "Sinalizar",
+                        "icon": "icon-arrow-right",
+                        "children": [
+                          {
+                            "type": "screen",
+                            "title": "Opções",
+                            "step": 2,
+                            "image": "telas/lista-34.png",
+                            "children": [
+                              {
+                                "type": "screen",
+                                "title": "Sinalizados",
+                                "step": 2,
+                                "image": "telas/lista-35.png",
+                                "children": []
+                              },
+                              {
+                                "type": "screen",
+                                "title": "Não sinalizada",
+                                "step": 2,
+                                "image": "telas/lista-36.png",
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "type": "action",
+                        "title": "Prioridade",
+                        "icon": "icon-arrow-right",
+                        "children": [
+                          {
+                            "type": "screen",
+                            "title": "Opções",
+                            "step": 2,
+                            "image": "telas/lista-37.png",
+                            "children": [
+                              {
+                                "type": "screen",
+                                "title": "Qualquer",
+                                "step": 2,
+                                "image": "telas/lista-38.png",
+                                "children": []
+                              },
+                              {
+                                "type": "screen",
+                                "title": "Baixa",
+                                "step": 2,
+                                "image": "telas/lista-39.png",
+                                "children": []
+                              },
+                              {
+                                "type": "screen",
+                                "title": "Média",
+                                "step": 2,
+                                "image": "telas/lista-40.png",
+                                "children": []
+                              },
+                              {
+                                "type": "screen",
+                                "title": "Alta",
+                                "step": 2,
+                                "image": "telas/lista-41.png",
+                                "children": []
+                              },
+                              {
+                                "type": "screen",
+                                "title": "Nenhuma prioridade",
+                                "step": 2,
+                                "image": "telas/lista-42.png",
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "type": "action",
+                        "title": "Listas",
+                        "icon": "icon-arrow-right",
+                        "children": [
+                          {
+                            "type": "screen",
+                            "title": "Opções",
+                            "step": 2,
+                            "image": "telas/lista-43.png",
+                            "children": [
+                              {
+                                "type": "screen",
+                                "title": "Incluir",
+                                "step": 2,
+                                "image": "telas/lista-44.png",
+                                "children": [
+                                  {
+                                    "type": "screen",
+                                    "title": "Lista incluida",
+                                    "step": 2,
+                                    "image": "telas/lista-45.png",
+                                    "children": []
+                                  }
+                                ]
+                              },
+                              {
+                                "type": "screen",
+                                "title": "Excluir",
+                                "step": 2,
+                                "image": "telas/lista-46.png",
+                                "children": [
+                                  {
+                                    "type": "screen",
+                                    "title": "Lista excluída",
+                                    "step": 2,
+                                    "image": "telas/lista-47.png",
+                                    "children": []
+                                  }
+                                ]
+                              }
+                            ]
                           }
                         ]
                       }
                     ]
                   }
                 ]
-              },
-              {
-                "type": "action",
-                "title": "Baixar modelo",
-                "icon": "icon-arrow-right",
-                "children": [
-                  {
-                    "type": "screen",
-                    "title": "Baixar modelo",
-                    "step": 1,
-                    "image": "telas/ajustes-importar-modelo.png",
-                    "children": []
-                  }
-                ]
               }
             ]
-          }
-        ]
-      },
-      {
-        "type": "action",
-        "title": "Excluir dados",
-        "icon": "icon-arrow-right",
-        "children": [
+          },
           {
             "type": "screen",
-            "title": "Excluir dados",
-            "step": 1,
-            "image": "telas/ajustes-excluir.png",
-            "children": [
-              {
-                "type": "screen",
-                "title": "Dados excluídos",
-                "step": 1,
-                "image": "telas/ajustes-excluir-sucesso.png",
-                "children": []
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "action",
-        "title": "Solicitar suporte",
-        "icon": "icon-arrow-right",
-        "children": [
-          {
-            "type": "screen",
-            "title": "Whatsapp",
-            "step": 3,
-            "image": "telas/ajustes-whatsapp.png",
+            "title": "Lista criada com sucesso",
+            "step": 2,
+            "image": "telas/lista-48.png",
             "children": []
           }
         ]

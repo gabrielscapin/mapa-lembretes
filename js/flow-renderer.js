@@ -130,6 +130,9 @@
     function getStepInfo(step) {
         var stepNumber = Number(step);
 
+        if (stepNumber === 0)
+            return { activeDots: 0, label: 'Backlog' };
+
         if (stepNumber === 1)
             return { activeDots: 1, label: 'Design' };
 
@@ -151,9 +154,9 @@
             return null;
 
 
-        for (var dotIndex = 1; dotIndex <= 3; dotIndex += 1) {
+        for (var dotIndex = 0; dotIndex <= 3; dotIndex += 1) {
             var dotClass = dotIndex <= stepInfo.activeDots ? 'bg-emerald-500' : 'bg-transparent';
-            screenId.appendChild(createElement('div', dotClass + ' w-2 h-2 outline-2 outline-white rounded-xs'));
+            screenId.appendChild(createElement('div', dotClass + ' w-1 h-2 outline-2 outline-white rounded-[1px]'));
         }
 
         label.textContent = stepInfo.label;
@@ -163,9 +166,9 @@
     }
 
     function createScreenContent(node) {
-        var card = createElement('div', 'bg-black/5 rounded-md outline-2 outline-[#cccccc]');
-        var title = createElement('p', 'p-4 text-sm');
-        var details = createElement('div', 'p-4 pt-0 flex flex-col gap-4');
+        var card = createElement('div', 'p-6 bg-black/5 rounded-md outline-2 outline-[#cccccc]');
+        var title = createElement('p', 'text-sm');
+        var details = createElement('div', 'pt-4 flex flex-col gap-4');
         var screenId = createStepIndicator(node.step);
         var imageSources = getImageSources(node);
 
@@ -186,7 +189,7 @@
     function createActionContent(node) {
         var card = createElement('div', 'bg-black/5 rounded-md outline-2 outline-[#cccccc]');
         var row = createElement('div', 'flex gap-2 p-2');
-        var icon = createElement('div', (node.icon || 'icon-arrow-right') + ' opacity-50');
+        var icon = createElement('div', (node.icon || 'icon-arrow-right') + ' opacity-30');
         var title = createElement('p', 'text-sm');
 
         title.textContent = node.title || '';

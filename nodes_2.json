@@ -1,92 +1,432 @@
 {
-  "flowTitle": "Resumo anual",
+  "flowTitle": "Gestão de lembretes",
   "root": {
     "type": "screen",
-    "title": "Resumo ano atual",
+    "title": "Início",
     "step": 2,
-    "image": "telas/resumo.png",
+    "image": "telas/gestaolembrete-0.png",
     "children": [
       {
-        "type": "action",
-        "title": "Selecionar ano",
-        "icon": "icon-arrow-right",
+        "type": "screen",
+        "title": "Lista de lembretes",
+        "step": 2,
+        "image": "telas/gestaolembrete-1.png",
         "children": [
           {
             "type": "screen",
-            "title": "Seletor",
-            "step": 2,
-            "image": "telas/resumo-selecionarano.png",
-            "children": []
-          }
-        ]
-      },
-      {
-        "type": "action",
-        "title": "Navegar anos",
-        "icon": "icon-arrow-right",
-        "children": [
-          {
-            "type": "screen",
-            "title": "Ano futuro",
-            "step": 2,
-            "image": "telas/resumo-anofuturo.png",
-            "children": []
-          },
-          {
-            "type": "screen",
-            "title": "Ano passado",
-            "step": 2,
-            "image": "telas/resumo-anopassado.png",
-            "children": [
-              {
-                "type": "screen",
-                "title": "Limite do MEI extrapolado",
-                "step": 2,
-                "image": [
-                  "telas/resumo-limiteb1.png",
-                  "telas/resumo-limiteb2.png"
-                ],
-                "children": []
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "action",
-        "title": "Filtrar",
-        "icon": "icon-arrow-right",
-        "children": [
-          {
-            "type": "screen",
-            "title": "Com nota",
-            "step": 2,
-            "image": "telas/resumo-filtrocomnota.png",
-            "children": []
-          },
-          {
-            "type": "screen",
-            "title": "Sem nota",
-            "step": 2,
-            "image": "telas/resumo-filtrosemnota.png",
-            "children": []
-          }
-        ]
-      },
-      {
-        "type": "action",
-        "title": "Limite do MEI",
-        "icon": "icon-arrow-right",
-        "children": [
-          {
-            "type": "screen",
-            "title": "Limite do MEI normal",
+            "title": "Adição rápida",
             "step": 2,
             "image": [
-              "telas/resumo-limitea1.png",
-              "telas/resumo-limitea2.png"
+              "telas/gestaolembrete-2.png"
             ],
-            "children": []
+            "children":[
+              {
+                "type": "screen",
+                "title": "Adição rápida concluída",
+                "step": 2,
+                "image": [
+                  "telas/gestaolembrete-3.png"
+                ],
+                "children":[]
+              }
+
+            ]
+          },
+          {
+            "type": "screen",
+            "title": "Opções do lembrete",
+            "step": 2,
+            "image": [
+              "telas/gestaolembrete-4a.png",
+              "telas/gestaolembrete-4b.png"
+            ],
+            "children": [
+              {
+                "type": "action",
+                "title": "Editar detalhes",
+                "icon": "icon-arrow-right",
+                "children": [
+                  {
+                    "type": "screen",
+                    "title": "Editar detalhes do lembrete",
+                    "step": 2,
+                    "image": [
+                      "telas/gestaolembrete-5a.png",
+                      "telas/gestaolembrete-5b.png"
+                    ],
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "type": "action",
+                "title": "Sinalizar / Anular sinalização",
+                "icon": "icon-arrow-right",
+                "children": [
+                  {
+                    "type": "screen",
+                    "title": "Sinalização anulada",
+                    "step": 2,
+                    "image": [
+                      "telas/gestaolembrete-6.png"
+                    ],
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "type": "action",
+                "title": "Apagar",
+                "icon": "icon-arrow-right",
+                "children": [
+                  {
+                    "type": "screen",
+                    "title": "Lista de apagados",
+                    "step": 2,
+                    "image": [
+                      "telas/gestaolembrete-7.png"
+                    ],
+                    "children": [
+                      {
+                        "type": "screen",
+                        "title": "Lembretes apagados",
+                        "step": 2,
+                        "image": [
+                          "telas/gestaolembrete-8.png"
+                        ],
+                        "children": [
+                          {
+                            "type": "screen",
+                            "title": "Opções",
+                            "step": 2,
+                            "image": [
+                              "telas/gestaolembrete-9.png"
+                            ],
+                            "children": [
+                              {
+                                "type": "action",
+                                "title": "Mover",
+                                "icon": "icon-arrow-right",
+                                "children": [
+                                  {
+                                    "type": "screen",
+                                    "title": "Mover para",
+                                    "step": 2,
+                                    "image": [
+                                      "telas/gestaolembrete-10.png"
+                                    ],
+                                    "children": [
+                                      {
+                                        "type": "screen",
+                                        "title": "Lembrete movido",
+                                        "step": 2,
+                                        "image": [
+                                          "telas/gestaolembrete-12.png"
+                                        ],
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "type": "action",
+                                "title": "Apagar",
+                                "icon": "icon-arrow-right",
+                                "children": [
+                                  {
+                                    "type": "screen",
+                                    "title": "Confirmação",
+                                    "step": 2,
+                                    "image": [
+                                      "telas/gestaolembrete-11.png"
+                                    ],
+                                    "children": [
+                                      {
+                                        "type": "screen",
+                                        "title": "Lembrete apagado",
+                                        "step": 2,
+                                        "image": [
+                                          "telas/gestaolembrete-12.png"
+                                        ],
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "action",
+                "title": "Marcar como concluído",
+                "icon": "icon-arrow-right",
+                "children": [
+                  {
+                    "type": "screen",
+                    "title": "Lembrete concluído",
+                    "step": 2,
+                    "image": [
+                      "telas/gestaolembrete-13.png"
+                    ],
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "type": "action",
+                "title": "Data limite",
+                "icon": "icon-arrow-right",
+                "children": [
+                  {
+                    "type": "screen",
+                    "title": "Opções para data limite",
+                    "step": 2,
+                    "image": [
+                      "telas/gestaolembrete-14.png"
+                    ],
+                    "children": [
+                      {
+                        "type": "screen",
+                        "title": "Data personalizada",
+                        "step": 2,
+                        "image": [
+                          "telas/gestaolembrete-15.png"
+                        ],
+                        "children": [
+                          {
+                            "type": "screen",
+                            "title": "Data limite confirmada",
+                            "step": 2,
+                            "image": [
+                              "telas/gestaolembrete-16.png"
+                            ],
+                            "children": []
+                          }
+
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "action",
+                "title": "Marcar como urgente / Remover alarme urgente",
+                "icon": "icon-arrow-right",
+                "children": [
+                  {
+                    "type": "screen",
+                    "title": "Com alarme urgente",
+                    "step": 2,
+                    "image": [
+                      "telas/gestaolembrete-17.png"
+                    ],
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "type": "action",
+                "title": "Mover para lista",
+                "icon": "icon-arrow-right",
+                "children": [
+                  {
+                    "type": "screen",
+                    "title": "Escolher lista de destino",
+                    "step": 2,
+                    "image": [
+                      "telas/gestaolembrete-18.png"
+                    ],
+                    "children": [
+                      {
+                        "type": "screen",
+                        "title": "Lembrete movido",
+                        "step": 2,
+                        "image": [
+                          "telas/gestaolembrete-19.png"
+                        ],
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "action",
+                "title": "Nova seção com seleção",
+                "icon": "icon-arrow-right",
+                "children": [
+                  {
+                    "type": "screen",
+                    "title": "Seções criadas",
+                    "step": 2,
+                    "image": [
+                      "telas/gestaolembrete-20.png"
+                    ],
+                    "children": [
+                      {
+                        "type": "screen",
+                        "title": "Nomes das seções",
+                        "step": 2,
+                        "image": [
+                          "telas/gestaolembrete-21.png"
+                        ],
+                        "children": [
+                          {
+                            "type": "screen",
+                            "title": "Seções confirmadas",
+                            "step": 2,
+                            "image": [
+                              "telas/gestaolembrete-22.png"
+                            ],
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "action",
+                "title": "Etiquetas",
+                "icon": "icon-arrow-right",
+                "children": [
+                  {
+                    "type": "screen",
+                    "title": "Opções",
+                    "step": 2,
+                    "image": [
+                      "telas/gestaolembrete-23.png"
+                    ],
+                    "children": [
+                      {
+                        "type": "screen",
+                        "title": "Adicionar etiqueta",
+                        "step": 2,
+                        "image": [
+                          "telas/gestaolembrete-24.png"
+                        ],
+                        "children": [
+                          {
+                            "type": "screen",
+                            "title": "Novas etiquetas",
+                            "step": 2,
+                            "image": [
+                              "telas/gestaolembrete-25.png"
+                            ],
+                            "children": [
+                              {
+                                "type": "screen",
+                                "title": "Etiquetas adicionadas",
+                                "step": 2,
+                                "image": [
+                                  "telas/gestaolembrete-26.png"
+                                ],
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "action",
+                "title": "Criar subtarefa",
+                "icon": "icon-arrow-right",
+                "children": [
+                  {
+                    "type": "screen",
+                    "title": "Subtarefa confirmada",
+                    "step": 2,
+                    "image": [
+                      "telas/gestaolembrete-27.png"
+                    ],
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "type": "action",
+                "title": "Prioridade",
+                "icon": "icon-arrow-right",
+                "children": [
+                  {
+                    "type": "screen",
+                    "title": "Opções",
+                    "step": 2,
+                    "image": [
+                      "telas/gestaolembrete-28.png"
+                    ],
+                    "children": [
+                      {
+                        "type": "screen",
+                        "title": "Prioridade Baixa",
+                        "step": 2,
+                        "image": [
+                          "telas/gestaolembrete-29.png"
+                        ],
+                        "children": []
+                      },
+                      {
+                        "type": "screen",
+                        "title": "Prioridade Média",
+                        "step": 2,
+                        "image": [
+                          "telas/gestaolembrete-30.png"
+                        ],
+                        "children": []
+                      },
+                      {
+                        "type": "screen",
+                        "title": "Prioridade Alta",
+                        "step": 2,
+                        "image": [
+                          "telas/gestaolembrete-31.png"
+                        ],
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "action",
+                "title": "Cortar / Copiar",
+                "icon": "icon-arrow-right",
+                "children": [
+                  {
+                    "type": "screen",
+                    "title": "Novo lembrete a partir do clipboard",
+                    "step": 2,
+                    "image": [
+                      "telas/gestaolembrete-32.png"
+                    ],
+                    "children": [
+                      {
+                        "type": "screen",
+                        "title": "Lembrete colado",
+                        "step": 2,
+                        "image": [
+                          "telas/gestaolembrete-33.png"
+                        ],
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           }
         ]
       }
