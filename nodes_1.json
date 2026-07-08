@@ -223,26 +223,10 @@
                         "children": [
                           {
                             "type": "screen",
-                            "title": "Câmera",
-                            "step": 1,
-                            "image": "telas/novolembrete-25.png",
-                            "children": [
-                              {
-                                "type": "screen",
-                                "title": "Confirmar foto",
-                                "step": 2,
-                                "image": "telas/novolembrete-26.png",
-                                "children": [
-                                  {
-                                    "type": "screen",
-                                    "title": "Foto adicionada",
-                                    "step": 3,
-                                    "image": "telas/novolembrete-27.png",
-                                    "children": []
-                                  }
-                                ]
-                              }
-                            ]
+                            "title": "Imagem adicionada",
+                            "step": 3,
+                            "image": "telas/novolembrete-27.png",
+                            "children": []
                           }
                         ]
                       }

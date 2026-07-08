@@ -318,6 +318,26 @@
         window.treemain = tree;
     }
 
+    function runTreeAction(actionName) {
+        if (window.treemain && typeof window.treemain[actionName] === 'function')
+            window.treemain[actionName]();
+    }
+
+    function bindTreeControls() {
+        var collapseButton = document.getElementById('collapseAllNodes');
+        var expandButton = document.getElementById('expandAllNodes');
+
+        if (collapseButton)
+            collapseButton.addEventListener('click', function() {
+                runTreeAction('collapseAll');
+            });
+
+        if (expandButton)
+            expandButton.addEventListener('click', function() {
+                runTreeAction('expandAll');
+            });
+    }
+
     function bindFancybox() {
         if (window.Fancybox) {
             Fancybox.bind('[data-fancybox]', {
@@ -474,6 +494,7 @@
     }
 
     jsPlumb.ready(function() {
+        bindTreeControls();
         loadFlowList().catch(showLoadError);
     });
 })();

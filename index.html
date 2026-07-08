@@ -17,10 +17,10 @@
     <header class="border border-white fixed top-0 right-0 left-0 z-50 bg-white/70 backdrop-blur-sm shadow-black/5 shadow-xl px-9 py-3 flex gap-3 justify-between items-center">
       <h1 class="text-lg font-semibold h-10 leading-10">Lembretes App</h1>
       <div class="flex gap-3">
-        <button type="button" class="inline-flex items-center rounded-md bg-white px-3 py-2 text-sm font-semibold text-gray-900 shadow-xs inset-ring inset-ring-gray-300 hover:bg-gray-50">
+        <button id="collapseAllNodes" type="button" aria-label="Recolher todos os nodes" title="Recolher todos os nodes" class="inline-flex items-center rounded-md bg-white px-3 py-2 text-sm font-semibold text-gray-900 shadow-xs inset-ring inset-ring-gray-300 hover:bg-gray-50">
           <div class="icon-minus"></div>
         </button>
-        <button type="button" class="inline-flex items-center rounded-md bg-white px-3 py-2 text-sm font-semibold text-gray-900 shadow-xs inset-ring inset-ring-gray-300 hover:bg-gray-50">
+        <button id="expandAllNodes" type="button" aria-label="Expandir todos os nodes" title="Expandir todos os nodes" class="inline-flex items-center rounded-md bg-white px-3 py-2 text-sm font-semibold text-gray-900 shadow-xs inset-ring inset-ring-gray-300 hover:bg-gray-50">
           <div class="icon-plus"></div>
         </button>
         <el-select id="flowSelect" name="selected" value="1" class="w-64 block">

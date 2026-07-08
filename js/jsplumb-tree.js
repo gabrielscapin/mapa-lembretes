@@ -311,6 +311,26 @@ $.jsPlumbTree = function(_jsPlumb, options) {
             endpoint.setExpanded(false);
     };
 
+    /** Expands every node currently loaded in the tree. */
+    this.expandAll = function() {
+        var root = this.nodeById(0);
+        if (!root)
+            return;
+
+        this._toggleBranch(root.data('id'), true, true);
+        this._setEndpointExpanded(root.data('id'), true);
+    };
+
+    /** Collapses every node currently loaded in the tree. */
+    this.collapseAll = function() {
+        var root = this.nodeById(0);
+        if (!root)
+            return;
+
+        this._toggleBranch(root.data('id'), false, true);
+        this._setEndpointExpanded(root.data('id'), false);
+    };
+
     /** Updates and redraws the whole tree. */
     this.update = function() {
         // we are about to do a lot of work - so disable drawing
