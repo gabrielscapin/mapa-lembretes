@@ -352,6 +352,17 @@
         return loadedFlow && loadedFlow.flowTitle ? loadedFlow.flowTitle : fileName;
     }
 
+    function setTreeLoading(isLoading) {
+        var spinner = document.getElementById('treeLoadingSpinner');
+        var container = document.getElementById('treemain');
+
+        if (spinner)
+            spinner.hidden = !isLoading;
+
+        if (container)
+            container.setAttribute('aria-busy', isLoading ? 'true' : 'false');
+    }
+
     function setActiveSelectItem(fileName, flow) {
         var select = document.getElementById('flowSelect');
         var selectedLabel = document.getElementById('flowSelectLabel');
@@ -406,12 +417,26 @@
     function loadFlow(fileName) {
         var token = ++flowLoadToken;
 
+        setTreeLoading(true);
+
         return fetchFlow(fileName)
             .then(function(flow) {
                 if (token !== flowLoadToken)
                     return;
 
                 return renderFlow(flow, fileName, token);
+            })
+            .then(function(result) {
+                if (token === flowLoadToken)
+                    setTreeLoading(false);
+
+                return result;
+            }, function(error) {
+                if (token !== flowLoadToken)
+                    return;
+
+                setTreeLoading(false);
+                throw error;
             });
     }
 
@@ -487,6 +512,7 @@
         var message = createElement('p', 'text-sm text-red-700');
 
         console.error(error);
+        setTreeLoading(false);
         clearTree();
         container.innerHTML = '';
         message.textContent = 'Nao foi possivel carregar o fluxo selecionado.';

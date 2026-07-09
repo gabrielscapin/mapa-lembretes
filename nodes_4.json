@@ -20,7 +20,29 @@
             "type": "action",
             "title": "Ver como colunas",
             "icon": "icon-arrow-right",
-            "children": []
+            "children": [
+              {
+                "type": "screen",
+                "title": "Visualização em coluna",
+                "step": 1,
+                "image": [
+                  "telas/gestaolista-27.png"
+                ],
+                "children": [
+                  {
+                    "type": "screen",
+                    "title": "Scroll em coluna",
+                    "step": 1,
+                    "image": [
+                      "telas/gestaolista-29.png"
+                    ],
+                    "children": []
+                  }
+
+                ]
+              }
+
+            ]
           },
           {
             "type": "action",
